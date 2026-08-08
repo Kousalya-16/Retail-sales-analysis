@@ -8,6 +8,10 @@ The project started with a single flat retail sales table. The data was transfor
 
 ---
 
+## 📊 Dashboard Preview
+
+![Retail Sales Analysis Dashboard](Dashboard.png)
+
 ## 🎯 Business Objectives
 
 The main objectives of this project are to:
